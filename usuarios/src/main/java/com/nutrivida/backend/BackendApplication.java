@@ -1,0 +1,1 @@
+package com.nutrivida.backend; @org.springframework.boot.autoconfigure.SpringBootApplication public class BackendApplication { public static void main(String[] args) { org.springframework.boot.SpringApplication.run(BackendApplication.class,args); } }
